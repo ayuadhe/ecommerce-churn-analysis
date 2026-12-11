@@ -1,4 +1,7 @@
+-- ============================================================
 -- OVERALL CUSTOMER CHURN SUMMARY
+-- ============================================================
+
 SELECT
     COUNT(*) AS total_customers,
     COUNT(*) FILTER (WHERE churn = 1) AS churned_customers,
