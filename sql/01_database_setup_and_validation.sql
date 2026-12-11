@@ -1,3 +1,7 @@
+-- ============================================================
+-- DATABASE SETUP & DATA VALIDATION
+-- ============================================================
+
 -- 1. TABLE CREATION
 CREATE TABLE customers(
 	customer_id varchar(20) PRIMARY KEY,
