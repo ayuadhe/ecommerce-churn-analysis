@@ -64,6 +64,16 @@ FROM customers
 GROUP BY churn
 ORDER BY churn;
 
+-- 2.2 Tenure Comparison by Churn Status
+SELECT
+    churn,
+    COUNT(*) AS total_customers,
+    ROUND(AVG(tenure), 1) AS avg_tenure,
+    PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY tenure) AS median_tenure
+FROM customers
+GROUP BY churn
+ORDER BY churn;
+
 
 -- 3 CUSTOMER EXPERIENCE ANALYSIS
 -- 3.1 Churn Rate by Satisfaction Score
